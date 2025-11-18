@@ -1,0 +1,44 @@
+[
+    {
+        "ProductID": "A101",
+        "ProductName": "Wireless Mouse",
+        "Category": "Electronics",
+        "Price": 25.99
+    },
+    {
+        "ProductID": "B205",
+        "ProductName": "Coffee Mug",
+        "Category": "Kitchenware",
+        "Price": 8.50
+    },
+    {
+        "ProductID": "C312",
+        "ProductName": "Notebook (A5)",
+        "Category": "Stationery",
+        "Price": 4.25
+    },
+    {
+        "ProductID": "D409",
+        "ProductName": "LED Desk Lamp",
+        "Category": "Home Goods",
+        "Price": 45.00
+    },
+    {
+        "ProductID": "E550",
+        "ProductName": "T-Shirt (Medium)",
+        "Category": "Apparel",
+        "Price": 19.99
+    },
+    {
+        "ProductID": "F671",
+        "ProductName": "External SSD 1TB",
+        "Category": "Electronics",
+        "Price": 99.99
+    },
+    {
+        "ProductID": "G880",
+        "ProductName": "Fitness Tracker",
+        "Category": "Wearables",
+        "Price": 75.50
+    }
+]
